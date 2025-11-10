@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>पंजीकरण | जैन मैट्रिमोनी</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <div class="max-w-3xl mx-auto my-10 bg-white shadow-lg rounded-2xl p-8">
+    <h2 class="text-3xl font-bold text-indigo-700 mb-6 text-center">अपनी प्रोफ़ाइल बनाएं</h2>
+
+    <form action="#" class="space-y-6">
+      <!-- Basic Details -->
+      <div>
+        <h3 class="font-semibold text-lg mb-2">मूल विवरण</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="पूरा नाम" class="border p-3 rounded-lg w-full" required>
+          <input type="number" placeholder="आयु" class="border p-3 rounded-lg w-full" required>
+          <input type="text" placeholder="लिंग" class="border p-3 rounded-lg w-full" required>
+          <input type="text" placeholder="जाति/उप-जाति" class="border p-3 rounded-lg w-full" required>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <h3 class="font-semibold text-lg mb-2">शैक्षणिक विवरण</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="उच्चतम योग्यता" class="border p-3 rounded-lg w-full" required>
+          <input type="text" placeholder="कॉलेज/विश्वविद्यालय" class="border p-3 rounded-lg w-full" required>
+        </div>
+      </div>
+
+      <!-- Profession -->
+      <div>
+        <h3 class="font-semibold text-lg mb-2">व्यावसायिक विवरण</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="पेशा" class="border p-3 rounded-lg w-full" required>
+          <input type="text" placeholder="कंपनी का नाम" class="border p-3 rounded-lg w-full">
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="font-semibold text-lg mb-2">संपर्क विवरण</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="मोबाइल नंबर" class="border p-3 rounded-lg w-full" required>
+          <input type="email" placeholder="ईमेल" class="border p-3 rounded-lg w-full">
+        </div>
+      </div>
+
+      <!-- Bio -->
+      <div>
+        <h3 class="font-semibold text-lg mb-2">बायोडाटा जोड़ें</h3>
+        <textarea placeholder="अपने बारे में लिखें..." rows="4" class="border p-3 rounded-lg w-full"></textarea>
+      </div>
+
+      <button type="submit" class="bg-indigo-600 text-white w-full py-3 rounded-lg hover:bg-indigo-700">
+        अभी पंजीकरण करें
+      </button>
+
+      <p class="text-center text-gray-600">पहले से पंजीकृत हैं?
+        <a href="login.html" class="text-indigo-600 font-semibold">यहाँ लॉगिन करें</a>
+      </p>
+    </form>
+  </div>
+</body>
+</html>
